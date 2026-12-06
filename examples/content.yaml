@@ -1,0 +1,32 @@
+# Every card comes from this file. Change the text, run `media-gen build`, and
+# you get the stills, the reel, the manifest and a posts.yaml the gate accepts.
+
+brand: Qistas
+footer: chaams.github.io/qistas
+hashtags: "#qa #llm #arabic"
+
+palette:
+  top: "#1a1c22"
+  bottom: "#090a0d"
+  ink: "#f3f3f5"
+  muted: "#9498a1"
+  accent: "#e87a28"
+
+items:
+  - id: dialect
+    headline: A gate that says no
+    body: >-
+      Qistas blocks the pull request when an Arabic answer drifts to the wrong
+      dialect. Five metrics, one exit code, no dashboard to read at 2 a.m.
+
+  - id: quota
+    headline: Twenty-five, not twenty-six
+    body: >-
+      The publish gate reads the account's usage before it posts. The twenty-sixth
+      post of the day is skipped locally, not refused by the platform.
+
+  - id: proof
+    headline: Limits in the README
+    body: >-
+      Every tool in this pipeline publishes what it does not see. A quality gate
+      that only reports its good half is a sales page.
